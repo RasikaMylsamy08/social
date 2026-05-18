@@ -1,0 +1,4 @@
+RewriteEngine On
+# Block direct access to config and includes
+RedirectMatch 403 ^/social_app/config/.*$
+RedirectMatch 403 ^/social_app/includes/.*$
